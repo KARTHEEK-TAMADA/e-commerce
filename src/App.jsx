@@ -1,8 +1,10 @@
 import Home from './Home'
+import Sample from './example/Sample'
 function App(){
   return(
-    <div>
+    <div className='App'>
       <Home/>
+      <Sample/>
     </div>
   )
 }
